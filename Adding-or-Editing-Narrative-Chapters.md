@@ -1,5 +1,3 @@
-# The Narrative Files
-
 The narrative tour portion of a poster is stored in XML files. These files are controlled by a Git repository. If you need guidance on how to edit or add these files in GitHub, refer to the [instructions for editing git and GitHub](github.md). The narrative files are located in the `narrative` directory, within a subdirectory named after the poster's short name, and finally in a file named by language. For instance:
 
 ```
